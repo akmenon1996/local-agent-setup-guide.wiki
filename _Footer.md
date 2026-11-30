@@ -1,0 +1,1 @@
+Detailed commands and implementation are maintained in the [repository](https://github.com/akmenon1996/local-agent-setup-guide). Keep personal notes, usage records and backups out of this public wiki.
