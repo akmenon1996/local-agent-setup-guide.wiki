@@ -22,3 +22,5 @@ cd local-agent-setup-guide
 Your real vault, usage ledger, conversations, model weights and backups do not belong in this public wiki or repository. The guide contains blank templates and reusable code. A cloud guide still uses its provider; installing a local worker does not make that chat local.
 
 The example MLX setup targets Apple Silicon; model fit must be reassessed for each laptop. Local token counts are activity measurements, not proven cloud or dollar savings.
+
+- [[Local writing and small thinking|Local-writing-and-reasoning]]
